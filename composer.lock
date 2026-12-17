@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "8a435a8be0db6f83aa658068e455891c",
+    "content-hash": "52807bf6bfaa251bda8d8ab034d0381f",
     "packages": [
         {
             "name": "mammatus/kubernetes-contracts",
@@ -11202,16 +11202,16 @@
         },
         {
             "name": "wyrihaximus/makefiles",
-            "version": "0.16.3",
+            "version": "0.16.4",
             "source": {
                 "type": "git",
                 "url": "https://github.com/WyriHaximus/Makefiles.git",
-                "reference": "3a47ae473d5f4de2de5aebc21c5fb3263b4294d8"
+                "reference": "d2161f29aab470dca839ce746d5e6ff85300ec6a"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/WyriHaximus/Makefiles/zipball/3a47ae473d5f4de2de5aebc21c5fb3263b4294d8",
-                "reference": "3a47ae473d5f4de2de5aebc21c5fb3263b4294d8",
+                "url": "https://api.github.com/repos/WyriHaximus/Makefiles/zipball/d2161f29aab470dca839ce746d5e6ff85300ec6a",
+                "reference": "d2161f29aab470dca839ce746d5e6ff85300ec6a",
                 "shasum": ""
             },
             "require": {
@@ -11252,7 +11252,7 @@
             "description": "🧱 Makefile building blocks",
             "support": {
                 "issues": "https://github.com/WyriHaximus/Makefiles/issues",
-                "source": "https://github.com/WyriHaximus/Makefiles/tree/0.16.3"
+                "source": "https://github.com/WyriHaximus/Makefiles/tree/0.16.4"
             },
             "funding": [
                 {
@@ -11260,8 +11260,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-12-14T17:31:30+00:00",
-            "published-time": "2026-12-14T21:20:49+00:00"
+            "time": "2026-12-17T06:33:02+00:00",
+            "published-time": "2026-12-17T06:34:04+00:00"
         },
         {
             "name": "wyrihaximus/phpstan-no-safe",
